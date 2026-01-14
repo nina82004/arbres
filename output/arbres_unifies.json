@@ -1,0 +1,1822 @@
+[
+  {
+    "nom_francais": "Arbre aux quarante écus",
+    "genre": "Ginkgo",
+    "espece": "biloba",
+    "hauteur": "22",
+    "circonference": "355",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.82295102398932, 2.3374722492459696"
+  },
+  {
+    "nom_francais": "Arbre à Gutta-Percha",
+    "genre": "Eucommia",
+    "espece": "ulmoides",
+    "hauteur": "15",
+    "circonference": "195",
+    "localisation": "PARIS 7E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.857772504306936, 2.2972457519078247"
+  },
+  {
+    "nom_francais": "Cyprès Chauve",
+    "genre": "Taxodium",
+    "espece": "distichum",
+    "hauteur": "18",
+    "circonference": "305",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.8326105737739, 2.411452735786781"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "robur",
+    "hauteur": "30",
+    "circonference": "475",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.84330787158673, 2.449742615426643"
+  },
+  {
+    "nom_francais": "Sequoia",
+    "genre": "Sequoiadendron",
+    "espece": "giganteum",
+    "hauteur": "30",
+    "circonference": "515",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86945828649669, 2.2477134364964235"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "35",
+    "circonference": "430",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83213592811154, 2.4107051100274477"
+  },
+  {
+    "nom_francais": "Oranger des Osages",
+    "genre": "Maclura",
+    "espece": "pomifera",
+    "hauteur": "16",
+    "circonference": "215",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88566917919937, 2.3447140639945374"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "28",
+    "circonference": "505",
+    "localisation": "PARIS 8E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.865145918298765, 2.3133311934076186"
+  },
+  {
+    "nom_francais": "Sequoia",
+    "genre": "Sequoiadendron",
+    "espece": "giganteum",
+    "hauteur": "19",
+    "circonference": "360",
+    "localisation": "PARIS 8E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86697545705264, 2.319515215634701"
+  },
+  {
+    "nom_francais": "Orme de Sibérie",
+    "genre": "Zelkova",
+    "espece": "carpinifolia",
+    "hauteur": "16",
+    "circonference": "321",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86254970665174, 2.237898404323531"
+  },
+  {
+    "nom_francais": "Arbre aux quarante écus",
+    "genre": "Ginkgo",
+    "espece": "biloba",
+    "hauteur": "16",
+    "circonference": "180",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.86385698772611, 2.3966371547354712"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "10",
+    "circonference": "150",
+    "localisation": "PARIS 15E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.836425026086125, 2.2901856276830106"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "frainetto",
+    "hauteur": "14",
+    "circonference": "203",
+    "localisation": "PARIS 12E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.83881631672055, 2.4065668582736595"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "ilex",
+    "hauteur": "23",
+    "circonference": "200",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.81838918662161, 2.4379185082282153"
+  },
+  {
+    "nom_francais": "Magnolia",
+    "genre": "Magnolia",
+    "espece": "grandiflora",
+    "hauteur": "10",
+    "circonference": "190",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.847281171674815, 2.2519271322165757"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "hippocastanum",
+    "hauteur": "26",
+    "circonference": "390",
+    "localisation": "PARIS 17E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88233169960192, 2.3102453885200793"
+  },
+  {
+    "nom_francais": "Pin",
+    "genre": "Pinus",
+    "espece": "nigra subsp. laricio",
+    "hauteur": "20",
+    "circonference": "250",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86300960058363, 2.241773747107387"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "35",
+    "circonference": "528",
+    "localisation": "PARIS 12E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.83416244901348, 2.382559592189677"
+  },
+  {
+    "nom_francais": "Pterocarya",
+    "genre": "Pterocarya",
+    "espece": "fraxinifolia",
+    "hauteur": "30",
+    "circonference": "435",
+    "localisation": "PARIS 17E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88723844266431, 2.3171697823653368"
+  },
+  {
+    "nom_francais": "Arbre aux quarante écus",
+    "genre": "Ginkgo",
+    "espece": "biloba",
+    "hauteur": "20",
+    "circonference": "176",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.863392800334886, 2.396846539577293"
+  },
+  {
+    "nom_francais": "Erable",
+    "genre": "Acer",
+    "espece": "monspessulanum",
+    "hauteur": "11",
+    "circonference": "265",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.86193298907538, 2.39871043491187"
+  },
+  {
+    "nom_francais": "Catalpa",
+    "genre": "Catalpa",
+    "espece": "bignonioides",
+    "hauteur": "24",
+    "circonference": "397",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.87408216637905, 2.2591649767628947"
+  },
+  {
+    "nom_francais": "Sequoia",
+    "genre": "Sequoiadendron",
+    "espece": "giganteum",
+    "hauteur": "36",
+    "circonference": "645",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.864817944941024, 2.252676241273715"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "orientalis",
+    "hauteur": "26",
+    "circonference": "380",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86612721531167, 2.2625479335146435"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "28",
+    "circonference": "490",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86261831314692, 2.289804250957924"
+  },
+  {
+    "nom_francais": "Tilleul",
+    "genre": "Tilia",
+    "espece": "tomentosa",
+    "hauteur": "23",
+    "circonference": "220",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Alignement",
+    "geo_point": "48.88302932605956, 2.3700627971907866"
+  },
+  {
+    "nom_francais": "Libocèdre",
+    "genre": "Calocedrus",
+    "espece": "decurrens",
+    "hauteur": "22",
+    "circonference": "210",
+    "localisation": "PARIS 8E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86857287601004, 2.313325593912662"
+  },
+  {
+    "nom_francais": "Tulipier",
+    "genre": "Liriodendron",
+    "espece": "tulipifera",
+    "hauteur": "30",
+    "circonference": "310",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83940515607196, 2.4333744865867284"
+  },
+  {
+    "nom_francais": "Lilas de Perse",
+    "genre": "Melia",
+    "espece": "azedarach",
+    "hauteur": "10",
+    "circonference": "155",
+    "localisation": "PARIS 7E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85135747474973, 2.3251319038980833"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "16",
+    "circonference": "153",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86826040521768, 2.29356204045388"
+  },
+  {
+    "nom_francais": "Noisetier de Byzance",
+    "genre": "Corylus",
+    "espece": "colurna",
+    "hauteur": "16",
+    "circonference": "235",
+    "localisation": "PARIS 3E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86483748918709, 2.3606255373544416"
+  },
+  {
+    "nom_francais": "Cèdre",
+    "genre": "Cedrus",
+    "espece": "atlantica",
+    "hauteur": "6",
+    "circonference": "225",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86723653575138, 2.270294775073854"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "orientalis",
+    "hauteur": "24",
+    "circonference": "415",
+    "localisation": "PARIS 5E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.849351161300056, 2.3450329331937785"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "31",
+    "circonference": "570",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.8804042053364, 2.3813826943597394"
+  },
+  {
+    "nom_francais": "Plaqueminier",
+    "genre": "Diospyros",
+    "espece": "kaki",
+    "hauteur": "14",
+    "circonference": "121",
+    "localisation": "PARIS 7E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85580495491174, 2.300302928952899"
+  },
+  {
+    "nom_francais": "Pterocarya",
+    "genre": "Pterocarya",
+    "espece": "fraxinifolia",
+    "hauteur": "26",
+    "circonference": "371",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88609867629193, 2.344680142737716"
+  },
+  {
+    "nom_francais": "Arbre aux quarante écus",
+    "genre": "Ginkgo",
+    "espece": "biloba",
+    "hauteur": "20",
+    "circonference": "430",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.823128861157336, 2.3387092581960562"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "frainetto",
+    "hauteur": "15",
+    "circonference": "190",
+    "localisation": "PARIS 15E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.83964416264175, 2.300975580958026"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "24",
+    "circonference": "340",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83209713069508, 2.4112534014825378"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "22",
+    "circonference": "415",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.822604059870535, 2.3367012201599313"
+  },
+  {
+    "nom_francais": "Pistachier",
+    "genre": "Pistacia",
+    "espece": "terebinthus",
+    "hauteur": "12",
+    "circonference": "176",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84590426389465, 2.2530267667948825"
+  },
+  {
+    "nom_francais": "Figuier",
+    "genre": "Ficus",
+    "espece": "carica",
+    "hauteur": "5",
+    "circonference": "120",
+    "localisation": "PARIS 13E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.828839497864905, 2.3497673462181323"
+  },
+  {
+    "nom_francais": "Cyprès Chauve",
+    "genre": "Taxodium",
+    "espece": "distichum",
+    "hauteur": "35",
+    "circonference": "282",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86020278555863, 2.259509509728375"
+  },
+  {
+    "nom_francais": "Erable",
+    "genre": "Acer",
+    "espece": "saccharinum",
+    "hauteur": "20",
+    "circonference": "265",
+    "localisation": "PARIS 15E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84278366994572, 2.2968613367111588"
+  },
+  {
+    "nom_francais": "Araucaria",
+    "genre": "Araucaria",
+    "espece": "araucana",
+    "hauteur": "12",
+    "circonference": "190",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.871660039793895, 2.250432980599612"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "40",
+    "circonference": "503",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86922606160851, 2.2460077731030017"
+  },
+  {
+    "nom_francais": "Arbre aux mouchoirs",
+    "genre": "Davidia",
+    "espece": "involucrata var. vilmoriniana",
+    "hauteur": "15",
+    "circonference": "122",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.87312360126717, 2.2487684479171466"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "26",
+    "circonference": "495",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.833818755961744, 2.4112193540499645"
+  },
+  {
+    "nom_francais": "Tamaris",
+    "genre": "Tamarix",
+    "espece": "sp.",
+    "hauteur": "3",
+    "circonference": "230",
+    "localisation": "PARIS 4E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85235484734731, 2.3518099200412093"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "19",
+    "circonference": "286",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.881009269624606, 2.3992230715237226"
+  },
+  {
+    "nom_francais": "Erable",
+    "genre": "Acer",
+    "espece": "pseudoplatanus",
+    "hauteur": "28",
+    "circonference": "437",
+    "localisation": "PARIS 8E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.87870298813323, 2.306474175057195"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "suber subsp. Occidentalis",
+    "hauteur": "11",
+    "circonference": "232",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84716612498836, 2.25292826534423"
+  },
+  {
+    "nom_francais": "Cèdre",
+    "genre": "Cedrus",
+    "espece": "atlantica",
+    "hauteur": "22",
+    "circonference": "430",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.82012550824947, 2.445117758922643"
+  },
+  {
+    "nom_francais": "Arbre à Gutta-Percha",
+    "genre": "Eucommia",
+    "espece": "ulmoides",
+    "hauteur": "14",
+    "circonference": "133",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.85780390697412, 2.3957407859010877"
+  },
+  {
+    "nom_francais": "Cedrele",
+    "genre": "Toona",
+    "espece": "sinensis",
+    "hauteur": "16",
+    "circonference": "234",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.89335545445399, 2.3468204796812233"
+  },
+  {
+    "nom_francais": "If",
+    "genre": "Taxus",
+    "espece": "baccata",
+    "hauteur": "13",
+    "circonference": "303",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.8858144164929, 2.3301156114644277"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "27",
+    "circonference": "360",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.887747513088314, 2.343508517049766"
+  },
+  {
+    "nom_francais": "Magnolia",
+    "genre": "Magnolia",
+    "espece": "grandiflora",
+    "hauteur": "10",
+    "circonference": "110",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84726186005018, 2.2525207708771546"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "30",
+    "circonference": "580",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88040062826234, 2.381298898975054"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "robur",
+    "hauteur": "30",
+    "circonference": "435",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83417403143496, 2.461320616442216"
+  },
+  {
+    "nom_francais": "Tulipier",
+    "genre": "Liriodendron",
+    "espece": "tulipifera",
+    "hauteur": "21",
+    "circonference": "225",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83198939877914, 2.4119924411807285"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "24",
+    "circonference": "450",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.873134003251636, 2.286795534244933"
+  },
+  {
+    "nom_francais": "Magnolia",
+    "genre": "Magnolia",
+    "espece": "grandiflora",
+    "hauteur": "10",
+    "circonference": "195",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84749478298023, 2.2519598546499586"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "30",
+    "circonference": "615",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.839515960696176, 2.4333342648445497"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "27",
+    "circonference": "510",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.829253212711265, 2.41318206133542"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "15",
+    "circonference": "317",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.8217706919343, 2.3229013014056803"
+  },
+  {
+    "nom_francais": "Pterocarya",
+    "genre": "Pterocarya",
+    "espece": "fraxinifolia",
+    "hauteur": "26",
+    "circonference": "380",
+    "localisation": "PARIS 9E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.87668684927223, 2.3319088954708587"
+  },
+  {
+    "nom_francais": "Magnolia",
+    "genre": "Magnolia",
+    "espece": "grandiflora",
+    "hauteur": "12",
+    "circonference": "163",
+    "localisation": "PARIS 7E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85741730392897, 2.3147251119535723"
+  },
+  {
+    "nom_francais": "Mûrier",
+    "genre": "Morus",
+    "espece": "alba",
+    "hauteur": "7",
+    "circonference": "80",
+    "localisation": "PARIS 4E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85786707488421, 2.3481193019963156"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "cerris",
+    "hauteur": "18",
+    "circonference": "190",
+    "localisation": "PARIS 13E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.83328754017152, 2.350246670407136"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "35",
+    "circonference": "420",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83208536842636, 2.41100088271903"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "30",
+    "circonference": "365",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.832298926112465, 2.410629479082838"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "hippocastanum",
+    "hauteur": "25",
+    "circonference": "335",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88011122661839, 2.38566687472895"
+  },
+  {
+    "nom_francais": "Figuier",
+    "genre": "Ficus",
+    "espece": "carica",
+    "hauteur": "10",
+    "circonference": "145",
+    "localisation": "PARIS 3E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.858282014145885, 2.3626526679895483"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "25",
+    "circonference": "651",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.822714704800305, 2.338688411499106"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "26",
+    "circonference": "375",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.86125585510327, 2.3950502620751446"
+  },
+  {
+    "nom_francais": "Cryptomeria",
+    "genre": "Cryptomeria",
+    "espece": "japonica",
+    "hauteur": "13",
+    "circonference": "135",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.831216574809346, 2.4116774009977107"
+  },
+  {
+    "nom_francais": "Robinier",
+    "genre": "Robinia",
+    "espece": "pseudoacacia",
+    "hauteur": "15",
+    "circonference": "365",
+    "localisation": "PARIS 5E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.852191438077774, 2.3472861856377225"
+  },
+  {
+    "nom_francais": "Sophora",
+    "genre": "Styphnolobium",
+    "espece": "japonicum",
+    "hauteur": "18",
+    "circonference": "320",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88595256938292, 2.3416816325136365"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "11",
+    "circonference": "140",
+    "localisation": "PARIS 15E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.83634112211272, 2.290209487098298"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "26",
+    "circonference": "390",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.824133933850376, 2.3379656946839114"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "27",
+    "circonference": "335",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83222068433813, 2.4105682257334626"
+  },
+  {
+    "nom_francais": "Grenadier",
+    "genre": "Punica",
+    "espece": "granatum",
+    "hauteur": "3",
+    "circonference": "30",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.8856415357491, 2.3438204500912323"
+  },
+  {
+    "nom_francais": "Libocèdre",
+    "genre": "Calocedrus",
+    "espece": "decurrens",
+    "hauteur": "20",
+    "circonference": "210",
+    "localisation": "PARIS 12E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84087770055659, 2.3921128567976853"
+  },
+  {
+    "nom_francais": "Sequoia",
+    "genre": "Sequoiadendron",
+    "espece": "giganteum",
+    "hauteur": "29",
+    "circonference": "335",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.87647407797467, 2.2574997537301686"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "5",
+    "circonference": "140",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.823345239668, 2.339683429513845"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "3",
+    "circonference": "110",
+    "localisation": "PARIS 5E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84488752280194, 2.3536691618715215"
+  },
+  {
+    "nom_francais": "Plaqueminier",
+    "genre": "Diospyros",
+    "espece": "lotus",
+    "hauteur": "13",
+    "circonference": "155",
+    "localisation": "PARIS 17E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.887281093948566, 2.317086624096253"
+  },
+  {
+    "nom_francais": "Plaqueminier",
+    "genre": "Diospyros",
+    "espece": "lotus",
+    "hauteur": "10",
+    "circonference": "115",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.86208456965049, 2.398576913530044"
+  },
+  {
+    "nom_francais": "Magnolia",
+    "genre": "Magnolia",
+    "espece": "grandiflora",
+    "hauteur": "10",
+    "circonference": "145",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84748765918048, 2.2525338764384095"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "32",
+    "circonference": "400",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.832403483414666, 2.4114617313961713"
+  },
+  {
+    "nom_francais": "Orme",
+    "genre": "Ulmus",
+    "espece": "minor",
+    "hauteur": "12",
+    "circonference": "200",
+    "localisation": "PARIS 4E ARRDT",
+    "domaine": "Alignement",
+    "geo_point": "48.855759637809996, 2.353991516603295"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "35",
+    "circonference": "410",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.832341186823534, 2.411435728413432"
+  },
+  {
+    "nom_francais": "Catalpa",
+    "genre": "Catalpa",
+    "espece": "speciosa",
+    "hauteur": "3",
+    "circonference": "200",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84758185001984, 2.2532779021891103"
+  },
+  {
+    "nom_francais": "Arbre aux quarante écus",
+    "genre": "Ginkgo",
+    "espece": "biloba",
+    "hauteur": "25",
+    "circonference": "434",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.847636383918534, 2.252746487560186"
+  },
+  {
+    "nom_francais": "Bouleau",
+    "genre": "Betula",
+    "espece": "nigra",
+    "hauteur": "20",
+    "circonference": "228",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84778224739848, 2.2537228817251775"
+  },
+  {
+    "nom_francais": "Tulipier",
+    "genre": "Liriodendron",
+    "espece": "tulipifera",
+    "hauteur": "18",
+    "circonference": "253",
+    "localisation": "PARIS 17E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.8946383149938, 2.326851263435612"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "6",
+    "circonference": "205",
+    "localisation": "PARIS 7E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85875368149572, 2.2954992515919237"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "orientalis",
+    "hauteur": "31",
+    "circonference": "645",
+    "localisation": "PARIS 8E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.87858281831969, 2.307559794134397"
+  },
+  {
+    "nom_francais": "Chicot du Canada",
+    "genre": "Gymnocladus",
+    "espece": "dioica",
+    "hauteur": "11",
+    "circonference": "155",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.8615163413308, 2.3990659845340123"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "orientalis",
+    "hauteur": "25",
+    "circonference": "248",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.8702224623106, 2.2481923753778386"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "25",
+    "circonference": "380",
+    "localisation": "PARIS 5E ARRDT",
+    "domaine": "Alignement",
+    "geo_point": "48.84929027609924, 2.3562112348828954"
+  },
+  {
+    "nom_francais": "Cyprès Chauve",
+    "genre": "Taxodium",
+    "espece": "distichum",
+    "hauteur": "30",
+    "circonference": "330",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86326316465342, 2.2407247706019686"
+  },
+  {
+    "nom_francais": "Orme de Sibérie",
+    "genre": "Zelkova",
+    "espece": "carpinifolia",
+    "hauteur": "20",
+    "circonference": "267",
+    "localisation": "PARIS 5E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.849946473217486, 2.344223855945223"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "hippocastanum",
+    "hauteur": "22",
+    "circonference": "363",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.85974252900819, 2.399983132227271"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "orientalis",
+    "hauteur": "24",
+    "circonference": "470",
+    "localisation": "PARIS 5E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84931650431551, 2.345186352900594"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "17",
+    "circonference": "330",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "DJS",
+    "geo_point": "48.86420036288687, 2.267960367030491"
+  },
+  {
+    "nom_francais": "Tulipier",
+    "genre": "Liriodendron",
+    "espece": "tulipifera",
+    "hauteur": "22",
+    "circonference": "211",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84650062322207, 2.252267168332087"
+  },
+  {
+    "nom_francais": "Erable",
+    "genre": "Acer",
+    "espece": "cappadocicum",
+    "hauteur": "18",
+    "circonference": "325",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.84094206801011, 2.4641321193579624"
+  },
+  {
+    "nom_francais": "Pterocarya",
+    "genre": "Pterocarya",
+    "espece": "fraxinifolia",
+    "hauteur": "28",
+    "circonference": "418",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.863110850991035, 2.2618006494055565"
+  },
+  {
+    "nom_francais": "Micocoulier",
+    "genre": "Celtis",
+    "espece": "koraiensis",
+    "hauteur": "9",
+    "circonference": "177",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84603981120142, 2.2540662827092532"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "hippocastanum",
+    "hauteur": "21",
+    "circonference": "370",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88447160112603, 2.343107754999368"
+  },
+  {
+    "nom_francais": "Micocoulier",
+    "genre": "Celtis",
+    "espece": "koraiensis",
+    "hauteur": "18",
+    "circonference": "290",
+    "localisation": "PARIS 15E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84264131753845, 2.296091104016332"
+  },
+  {
+    "nom_francais": "Cyprès Chauve",
+    "genre": "Taxodium",
+    "espece": "distichum",
+    "hauteur": "32",
+    "circonference": "362",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86017854998492, 2.2595002583960007"
+  },
+  {
+    "nom_francais": "Chicot du Canada",
+    "genre": "Gymnocladus",
+    "espece": "dioica",
+    "hauteur": "13",
+    "circonference": "180",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.869150319994105, 2.272252012873678"
+  },
+  {
+    "nom_francais": "Noyer",
+    "genre": "Juglans",
+    "espece": "nigra",
+    "hauteur": "26",
+    "circonference": "595",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83343581082583, 2.4127979326349194"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "32",
+    "circonference": "360",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83221393770444, 2.411387908957162"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "hippocastanum",
+    "hauteur": "26",
+    "circonference": "385",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86503551020094, 2.400931755232685"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "30",
+    "circonference": "740",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.880337104666346, 2.381291342815737"
+  },
+  {
+    "nom_francais": "Metaséquoia",
+    "genre": "Metasequoia",
+    "espece": "glyptostroboides",
+    "hauteur": "19",
+    "circonference": "251",
+    "localisation": "PARIS 17E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.89393780726534, 2.3244386625077906"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "35",
+    "circonference": "345",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83208718588047, 2.4111234049339947"
+  },
+  {
+    "nom_francais": "Noisetier de Byzance",
+    "genre": "Corylus",
+    "espece": "colurna",
+    "hauteur": "20",
+    "circonference": "260",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86159461179353, 2.291036270818486"
+  },
+  {
+    "nom_francais": "Magnolia",
+    "genre": "Magnolia",
+    "espece": "grandiflora",
+    "hauteur": "10",
+    "circonference": "205",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.85867307128757, 2.2583393528092057"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "23",
+    "circonference": "425",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "Alignement",
+    "geo_point": "48.85647419892438, 2.394618477682572"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "cerris",
+    "hauteur": "7",
+    "circonference": "56",
+    "localisation": "PARIS 10E ARRDT",
+    "domaine": "Alignement",
+    "geo_point": "48.868295444671816, 2.3631894428551883"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "16",
+    "circonference": "239",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.87308761417698, 2.248570197282071"
+  },
+  {
+    "nom_francais": "Plaqueminier",
+    "genre": "Diospyros",
+    "espece": "lotus",
+    "hauteur": "13",
+    "circonference": "160",
+    "localisation": "PARIS 7E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85579301773249, 2.300264322422256"
+  },
+  {
+    "nom_francais": "Noisetier de Byzance",
+    "genre": "Corylus",
+    "espece": "colurna",
+    "hauteur": "14",
+    "circonference": "205",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.872796324445474, 2.287540631362734"
+  },
+  {
+    "nom_francais": "Hêtre",
+    "genre": "Fagus",
+    "espece": "sylvatica",
+    "hauteur": "16",
+    "circonference": "420",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.839886238480304, 2.4338831267379852"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "25",
+    "circonference": "490",
+    "localisation": "PARIS 7E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85777577693094, 2.314530471693944"
+  },
+  {
+    "nom_francais": "Noisetier de Byzance",
+    "genre": "Corylus",
+    "espece": "colurna",
+    "hauteur": "20",
+    "circonference": "265",
+    "localisation": "PARIS 11E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86185385430401, 2.379087765579776"
+  },
+  {
+    "nom_francais": "Pterocarya",
+    "genre": "Pterocarya",
+    "espece": "fraxinifolia",
+    "hauteur": "28",
+    "circonference": "465",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.860033380573846, 2.2691346154875127"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "28",
+    "circonference": "520",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86562176547551, 2.399941138607966"
+  },
+  {
+    "nom_francais": "Cèdre",
+    "genre": "Cedrus",
+    "espece": "atlantica",
+    "hauteur": "5",
+    "circonference": "35",
+    "localisation": "PARIS 4E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.8497459363784, 2.3600393665237775"
+  },
+  {
+    "nom_francais": "Sequoia",
+    "genre": "Sequoia",
+    "espece": "sempervirens",
+    "hauteur": "18",
+    "circonference": "191",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86245184718756, 2.289590998794443"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "ilex",
+    "hauteur": "17",
+    "circonference": "270",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.82183889078391, 2.3357861462281275"
+  },
+  {
+    "nom_francais": "Frêne",
+    "genre": "Fraxinus",
+    "espece": "excelsior",
+    "hauteur": "21",
+    "circonference": "405",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88193878808814, 2.398256522215651"
+  },
+  {
+    "nom_francais": "Cèdre",
+    "genre": "Cedrus",
+    "espece": "atlantica",
+    "hauteur": "25",
+    "circonference": "407",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "CIMETIERE",
+    "geo_point": "48.860809632390676, 2.391843780988739"
+  },
+  {
+    "nom_francais": "Pterocarya",
+    "genre": "Pterocarya",
+    "espece": "fraxinifolia",
+    "hauteur": "26",
+    "circonference": "416",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.885301992232506, 2.3427208867461027"
+  },
+  {
+    "nom_francais": "Orme de Sibérie",
+    "genre": "Zelkova",
+    "espece": "carpinifolia",
+    "hauteur": "27",
+    "circonference": "445",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.872641757654996, 2.281364053188093"
+  },
+  {
+    "nom_francais": "Saule",
+    "genre": "Salix",
+    "espece": "babylonica",
+    "hauteur": "10",
+    "circonference": "160",
+    "localisation": "PARIS 1ER ARRDT",
+    "domaine": "Alignement",
+    "geo_point": "48.85774901106895, 2.339403945743016"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "28",
+    "circonference": "395",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.832600635230804, 2.410534923538474"
+  },
+  {
+    "nom_francais": "Savonnier",
+    "genre": "Koelreuteria",
+    "espece": "paniculata",
+    "hauteur": "10",
+    "circonference": "174",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.87354080359454, 2.290450184951525"
+  },
+  {
+    "nom_francais": "If",
+    "genre": "Taxus",
+    "espece": "baccata",
+    "hauteur": "14",
+    "circonference": "150",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.877042696680654, 2.380508435099865"
+  },
+  {
+    "nom_francais": "Sequoia",
+    "genre": "Sequoiadendron",
+    "espece": "giganteum",
+    "hauteur": "33",
+    "circonference": "553",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.879752051499075, 2.3806624573767166"
+  },
+  {
+    "nom_francais": "Noisetier de Byzance",
+    "genre": "Corylus",
+    "espece": "colurna",
+    "hauteur": "16",
+    "circonference": "160",
+    "localisation": "PARIS 20E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86583362319786, 2.4000829280727647"
+  },
+  {
+    "nom_francais": "Pin",
+    "genre": "Pinus",
+    "espece": "nigra",
+    "hauteur": "27",
+    "circonference": "353",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86396626466461, 2.25135076402639"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "30",
+    "circonference": "555",
+    "localisation": "PARIS 8E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86524779924705, 2.3133517483388184"
+  },
+  {
+    "nom_francais": "Pin",
+    "genre": "Pinus",
+    "espece": "bungeana",
+    "hauteur": "16",
+    "circonference": "90",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.82131243940147, 2.455898290583926"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "27",
+    "circonference": "470",
+    "localisation": "PARIS 9E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.876921252496146, 2.3467187956592257"
+  },
+  {
+    "nom_francais": "If",
+    "genre": "Taxus",
+    "espece": "baccata",
+    "hauteur": "5",
+    "circonference": "110",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83207758657087, 2.411817132919325"
+  },
+  {
+    "nom_francais": "Sequoia",
+    "genre": "Sequoia",
+    "espece": "sempervirens",
+    "hauteur": "22",
+    "circonference": "402",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.82202510003852, 2.3362770386072533"
+  },
+  {
+    "nom_francais": "Erable",
+    "genre": "Acer",
+    "espece": "monspessulanum",
+    "hauteur": "17",
+    "circonference": "209",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.8462426877782, 2.2513754114123214"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "25",
+    "circonference": "710",
+    "localisation": "PARIS 7E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.857838762835684, 2.293318744984814"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "ilex",
+    "hauteur": "13",
+    "circonference": "242",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84656522855311, 2.2524200093560425"
+  },
+  {
+    "nom_francais": "Saule",
+    "genre": "Salix",
+    "espece": "babylonica",
+    "hauteur": "10",
+    "circonference": "285",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86481041559825, 2.233706017269413"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "30",
+    "circonference": "600",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83951761273883, 2.4334329799079644"
+  },
+  {
+    "nom_francais": "Arbre aux quarante écus",
+    "genre": "Ginkgo",
+    "espece": "biloba",
+    "hauteur": "17",
+    "circonference": "210",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86289330961346, 2.261460571820377"
+  },
+  {
+    "nom_francais": "Pterocarya",
+    "genre": "Pterocarya",
+    "espece": "stenoptera",
+    "hauteur": "20",
+    "circonference": "587",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.84714674672381, 2.2519835357695808"
+  },
+  {
+    "nom_francais": "Orme",
+    "genre": "Ulmus",
+    "espece": "glabra",
+    "hauteur": "10",
+    "circonference": "180",
+    "localisation": "PARIS 4E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.852102027274, 2.350803868692218"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "34",
+    "circonference": "604",
+    "localisation": "PARIS 17E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.887621002634695, 2.316435229873108"
+  },
+  {
+    "nom_francais": "If",
+    "genre": "Taxus",
+    "espece": "baccata",
+    "hauteur": "15",
+    "circonference": "250",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.87095202002159, 2.24799069253662"
+  },
+  {
+    "nom_francais": "Arbre aux quarante écus",
+    "genre": "Ginkgo",
+    "espece": "biloba",
+    "hauteur": "24",
+    "circonference": "295",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88232085967634, 2.384087511289442"
+  },
+  {
+    "nom_francais": "Sophora",
+    "genre": "Styphnolobium",
+    "espece": "japonicum",
+    "hauteur": "12",
+    "circonference": "410",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.881465865661504, 2.3836769185762616"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "pavia",
+    "hauteur": "21",
+    "circonference": "310",
+    "localisation": "PARIS 17E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.89410543041636, 2.326277977159145"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "orientalis",
+    "hauteur": "28",
+    "circonference": "520",
+    "localisation": "PARIS 18E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88460843256252, 2.3439162521533463"
+  },
+  {
+    "nom_francais": "Aulne",
+    "genre": "Alnus",
+    "espece": "sp.",
+    "hauteur": "20",
+    "circonference": "240",
+    "localisation": "PARIS 15E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.842820740868255, 2.297287282933029"
+  },
+  {
+    "nom_francais": "Plaqueminier",
+    "genre": "Diospyros",
+    "espece": "virginiana",
+    "hauteur": "15",
+    "circonference": "175",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.83138289735175, 2.4114313653728985"
+  },
+  {
+    "nom_francais": "Plaqueminier",
+    "genre": "Diospyros",
+    "espece": "kaki",
+    "hauteur": "16",
+    "circonference": "150",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86482426835401, 2.2521678603116206"
+  },
+  {
+    "nom_francais": "Chêne",
+    "genre": "Quercus",
+    "espece": "ilex",
+    "hauteur": "11",
+    "circonference": "210",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.873680917218074, 2.2902524392466423"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "45",
+    "circonference": "535",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.86711843883388, 2.252942110616445"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "hippocastanum",
+    "hauteur": "11",
+    "circonference": "100",
+    "localisation": "PARIS 3E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.86147409766158, 2.3543747057171034"
+  },
+  {
+    "nom_francais": "Cèdre",
+    "genre": "Cedrus",
+    "espece": "atlantica",
+    "hauteur": "25",
+    "circonference": "358",
+    "localisation": "PARIS 13E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.82776601459065, 2.3592631864343536"
+  },
+  {
+    "nom_francais": "Cèdre",
+    "genre": "Cedrus",
+    "espece": "atlantica",
+    "hauteur": "20",
+    "circonference": "165",
+    "localisation": "PARIS 14E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.831967357296605, 2.325816813761035"
+  },
+  {
+    "nom_francais": "Cèdre",
+    "genre": "Cedrus",
+    "espece": "atlantica",
+    "hauteur": "25",
+    "circonference": "488",
+    "localisation": "BOIS DE BOULOGNE",
+    "domaine": "Jardin",
+    "geo_point": "48.863390731261134, 2.2404811309796577"
+  },
+  {
+    "nom_francais": "Noisetier de Byzance",
+    "genre": "Corylus",
+    "espece": "colurna",
+    "hauteur": "19",
+    "circonference": "230",
+    "localisation": "PARIS 4E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.85278262187125, 2.351016049448295"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "hippocastanum",
+    "hauteur": "22",
+    "circonference": "330",
+    "localisation": "PARIS 19E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.88007457788323, 2.3857046967000635"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "27",
+    "circonference": "450",
+    "localisation": "PARIS 16E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.87153634227522, 2.2781692443163384"
+  },
+  {
+    "nom_francais": "Arbre aux quarante écus",
+    "genre": "Ginkgo",
+    "espece": "biloba",
+    "hauteur": "25",
+    "circonference": "270",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.833685773765076, 2.4211119323803025"
+  },
+  {
+    "nom_francais": "Platane",
+    "genre": "Platanus",
+    "espece": "x hispanica",
+    "hauteur": "29",
+    "circonference": "340",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.832179973741376, 2.410633579855882"
+  },
+  {
+    "nom_francais": "Orme de Sibérie",
+    "genre": "Zelkova",
+    "espece": "sinica",
+    "hauteur": "18",
+    "circonference": "320",
+    "localisation": "BOIS DE VINCENNES",
+    "domaine": "Jardin",
+    "geo_point": "48.821793247965076, 2.4548439563694626"
+  },
+  {
+    "nom_francais": "Marronnier",
+    "genre": "Aesculus",
+    "espece": "hippocastanum",
+    "hauteur": "17",
+    "circonference": "369",
+    "localisation": "PARIS 13E ARRDT",
+    "domaine": "Jardin",
+    "geo_point": "48.83303012348956, 2.3506965031403526"
+  }
+]
