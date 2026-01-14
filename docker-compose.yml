@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  mongo:
+    image: mongo:latest
+    container_name: mongo-arbres
+    ports:
+      - "27018:27017"
+

@@ -2,8 +2,8 @@ import csv
 import json
 from pathlib import Path
 
-data_dir = Path("../data")
-output_dir = Path("../output")
+data_dir = Path("data")
+output_dir = Path("output")
 output_dir.mkdir(exist_ok=True)
 
 arbres = []
