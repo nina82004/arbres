@@ -1,7 +1,7 @@
 from pymongo import MongoClient
 
 MONGO_URI = "mongodb://localhost:27018"
-DB_NAME = "arbres_db"
+DB_NAME = "arbres"
 COLLECTION_NAME = "arbres"
 
 

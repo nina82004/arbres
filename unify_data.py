@@ -14,9 +14,9 @@ with open(data_dir / "arbres_paris.csv", encoding="utf-8") as f:
     for row in reader:
         if row.get("REMARQUABLE", "").lower() == "oui":
             arbres.append({
-                "nom_francais": row.get("LIBELLE FRANCAIS"),
+                "nom": row.get("LIBELLE FRANCAIS"),
                 "genre": row.get("GENRE"),
-                "espece": row.get("ESPECE"),
+                "latin": row.get("ESPECE"),
                 "hauteur": row.get("HAUTEUR (m)"),
                 "circonference":  float(row.get("CIRCONFERENCE (cm)")) /100,
                 "localisation": row.get("ARRONDISSEMENT"),
@@ -29,9 +29,9 @@ with open(data_dir / "arbres_92.csv", encoding="utf-8") as f:
 
     for row in reader:
         arbres.append({
-            "nom_francais": row.get("NOM_FRANCAIS"),
+            "nom": row.get("NOM_FRANCAIS"),
             "genre": row.get("NOM_LATIN").split(" ")[0] if row.get("NOM_LATIN") else None,
-            "espece": row.get("NOM_LATIN"),
+            "latin": row.get("NOM_LATIN"),
             "hauteur": row.get("HAUTEUR"),
             "circonference": row.get("CIRCONFERENCE"),
             "localisation": row.get("COMMUNE"),
