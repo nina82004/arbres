@@ -18,7 +18,7 @@ with open(data_dir / "arbres_paris.csv", encoding="utf-8") as f:
                 "genre": row.get("GENRE"),
                 "espece": row.get("ESPECE"),
                 "hauteur": row.get("HAUTEUR (m)"),
-                "circonference": row.get("CIRCONFERENCE (cm)"),
+                "circonference":  float(row.get("CIRCONFERENCE (cm)")) /100,
                 "localisation": row.get("ARRONDISSEMENT"),
                 "domaine": row.get("DOMANIALITE"),
                 "geo_point": row.get("geo_point_2d")
